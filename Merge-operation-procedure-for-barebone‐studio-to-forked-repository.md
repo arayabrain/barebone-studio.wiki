@@ -77,11 +77,11 @@ graph TD
           - なお上記の課題（frontend/build は fork先へはmerge不要）があることから、frontend/build は 今後 repository から管理対象外とする見込み
   3. conflictの解消後の作業
       1. 動作テスト
-          - ソースコード のconflict解消~merge が成功しても、既存のロジック等に破損・問題がないかは保証されていないため、動作テストを実施し、動作保証する
+          - ソースコード のconflict解消~merge が成功しても、既存のロジック等に破損・問題がないかは保証されていない。動作テストを実施し、動作保証する
       2. 動作テスト で問題がなければ、修正内容を commit & remote push する
 
 #### Remote (GitHub) 作業
 
 - `optinist-for-xxxxx/develop-main` への merge
   - github 上で、 `optinist-for-xxxxx/merge-barebone-studio` -> `optinist-for-xxxxx/develop-main` への merge PRを作成する
-  - `optinist-for-xxxxx/develop-main` への merge 完了後、念のため再度 develop-main で動作テストを行っておく。
+  - `optinist-for-xxxxx/develop-main` への merge 完了後、念のため develop-main branch で再度 動作テストを行っておく。
