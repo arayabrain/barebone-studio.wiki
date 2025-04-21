@@ -15,6 +15,30 @@ repository 間での merge が可能となっている。 （多少のconflict�
   - fork 先リポジトリを、`optinist-for-xxxxx` として説明する
   - `optinist-for-xxxxx` に、 `barebone-studio の deveop-main branch` をマージする、という手順を解説する
 
+### フローイメージ
+
+```mermaid
+graph TD
+    %% Repository relations
+    subgraph optinist[repo: optinist]
+    end
+    subgraph barebone_studio[repo: barebone-studio]
+        B_dev[develop-main]
+    end
+    subgraph optinist_for_xxxxx[repo: optinist-for-xxxxx]
+        C_merge[merge-barebone-studio]
+        C_dev[develop-main]
+    end
+
+    %% Fork relations
+    optinist -->|fork| barebone_studio
+    barebone_studio -->|fork| optinist_for_xxxxx
+
+    %% Branch merge relations
+    B_dev -->|merge| C_merge
+    C_merge -->|merge| C_dev
+```
+
 ### 環境準備
 
   1. local へ fork リポジトリを clone
