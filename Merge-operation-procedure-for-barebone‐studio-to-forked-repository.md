@@ -1,31 +1,31 @@
 ## 概要
 
-Araya で管理されている barebone-studio (optinist) からの 各 folk 先 repository では、commit history が tracking/maintenance されており、
+Araya で管理されている barebone-studio (optinist) からの 各 fork 先 repository では、commit history が tracking/maintenance されており、
 repository 間での merge が可能となっている。 （多少のconflictは都度発生する）
 
-- folk repository の例
+- fork repository の例
   - https://github.com/arayabrain/optinist-for-server
 
-以下で、barebone-studio -> folk repository への merge 手順を解説する。
+以下で、barebone-studio -> fork repository への merge 手順を解説する。
 
 ## 手順
 
 ### 前提
 
-  - folk 先リポジトリを、`optinist-for-xxxxx` として説明する
+  - fork 先リポジトリを、`optinist-for-xxxxx` として説明する
   - `optinist-for-xxxxx` に、 `barebone-studio の deveop-main branch` をマージする、という手順を解説する
 
 ### 環境準備
 
-  1. local へ folk リポジトリを clone
+  1. local へ fork リポジトリを clone
       ```bash
       git clone {optinist-for-xxxxx's URL}
       git switch develop-main
       ```
-  1. local の folk リポジトリ へ、merge 作業用の branch を作成（まだ存在しない場合）
+  1. local の fork リポジトリ へ、merge 作業用の branch を作成（まだ存在しない場合）
       ```bash
       git checkout -b merge-barebone-studio develop-main
-  1. local の folk リポジトリ へ、barebone-studio の remote url を追加
+  1. local の fork リポジトリ へ、barebone-studio の remote url を追加
       ```bash
       git remote add barebone-studio https://github.com/arayabrain/barebone-studio.git
       ```
@@ -50,7 +50,7 @@ repository 間での merge が可能となっている。 （多少のconflict�
         - 設定ファイル系 … pyproject.toml, package.json, yarn.lock, etc.
         - frotnend build data … frontend/build
           - 基本的には、frotnend build の差分は、merge 前にすべて rollback する形でよい
-          - なお上記の課題（frontend/build は folk先へはmerge不要）があることから、frontend/build は 今後 repository から管理対象外とする見込み
+          - なお上記の課題（frontend/build は fork先へはmerge不要）があることから、frontend/build は 今後 repository から管理対象外とする見込み
   3. conflictの解消後の作業
       1. 動作テスト
           - ソースコード のconflict解消~merge が成功しても、既存のロジック等に破損・問題がないかは保証されていないため、動作テストを実施し、動作保証する
