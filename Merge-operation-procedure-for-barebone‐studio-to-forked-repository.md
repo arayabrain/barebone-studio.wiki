@@ -46,12 +46,13 @@ graph TD
       git clone {optinist-for-xxxxx's URL}
       git switch develop-main
       ```
-  1. local の fork リポジトリ へ、merge 作業用の branch を作成（まだ存在しない場合）
+  2. local の fork リポジトリ へ、merge 作業用の branch を作成（まだ存在しない場合）
       ```bash
       git checkout -b merge-barebone-studio develop-main
-  1. local の fork リポジトリ へ、barebone-studio の remote url を追加
+  3. local の fork リポジトリ へ、barebone-studio の remote url を追加
       ```bash
       git remote add barebone-studio https://github.com/arayabrain/barebone-studio.git
+      git fetch barebone-studio
       ```
   1. barebone-studio の develop-main branch をcheckout
       ```bash
