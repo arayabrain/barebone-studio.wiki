@@ -6,3 +6,6 @@
 
 - Setting: Anyone
   - [Optinist_Testcase_Template_v1.0](https://docs.google.com/spreadsheets/d/1fYNnSANwzE70W0BqSSzLO9HWnnlnmPhG/edit?usp=sharing&ouid=110721479235758822364&rtpof=true&sd=true)
+
+- Setting: Restricted
+  - [Test case copy](https://docs.google.com/spreadsheets/d/11UTXT8kzz30EFLuUYcp7r8tp6m8UpXWu/edit?usp=sharing&ouid=110721479235758822364&rtpof=true&sd=true)
