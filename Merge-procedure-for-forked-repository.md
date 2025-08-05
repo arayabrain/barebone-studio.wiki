@@ -26,7 +26,7 @@ graph TD
         B_dev[develop-main]
     end
     subgraph optinist_for_xxxxx[repo: optinist-for-xxxxx]
-        C_merge[merge-barebone-studio]
+        C_merge[merge/barebone-studio]
         C_dev[develop-main]
     end
 
@@ -48,7 +48,7 @@ graph TD
       ```
   2. local の fork リポジトリ へ、merge 作業用の branch を作成（まだ存在しない場合）
       ```bash
-      git checkout -b merge-barebone-studio develop-main
+      git checkout -b merge/barebone-studio develop-main
   3. local の fork リポジトリ へ、barebone-studio の remote url を追加
       ```bash
       git remote add barebone-studio https://github.com/arayabrain/barebone-studio.git
@@ -63,9 +63,9 @@ graph TD
 
 #### Local作業
 
-  1. `merge-barebone-studio` branch へ、`barebone-studio/develop-main` branch を merge
+  1. `merge/barebone-studio` branch へ、`barebone-studio/develop-main` branch を merge
       ```
-      git switch merge-barebone-studio
+      git switch merge/barebone-studio
       git merge barebone-studio/develop-main
       ```
       - 通常、ここで一定のconflictが発生する。解消を実施する
@@ -84,5 +84,5 @@ graph TD
 #### Remote (GitHub) 作業
 
 - `optinist-for-xxxxx/develop-main` への merge
-  - github 上で、 `optinist-for-xxxxx/merge-barebone-studio` -> `optinist-for-xxxxx/develop-main` への merge PRを作成する
+  - github 上で、 `optinist-for-xxxxx/merge/barebone-studio` -> `optinist-for-xxxxx/develop-main` への merge PRを作成する
   - `optinist-for-xxxxx/develop-main` への merge 完了後、念のため develop-main branch で再度 動作テストを行っておく。
