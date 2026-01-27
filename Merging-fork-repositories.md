@@ -52,6 +52,10 @@ graph TD
   3. local の fork リポジトリ へ、barebone-studio の remote url を追加
       ```bash
       git remote add barebone-studio https://github.com/arayabrain/barebone-studio.git
+
+      # 同名の version tag の競合を回避するために、upstream (ここでは barebone-studio) の tag fetch を無効化
+      git config remote.barebone-studio.tagOpt --no-tags
+
       git fetch barebone-studio
       ```
   1. barebone-studio の develop-main branch をcheckout
