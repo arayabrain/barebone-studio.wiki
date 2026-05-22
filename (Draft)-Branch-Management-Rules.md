@@ -17,8 +17,8 @@
 
 | branch役割 | 現行branch名 | 更新後branch名 | 備考 |
 | - | - | - | - |
-| Related repositories のメンテナンス用 (python 3.9) | develop-main | support/v* | 現在時点(2026-3)の旧optinistはvesion 2系のため、`support/v2` とする |
 | Araya主開発用branch  (python 3.11 + 追加機能) | develop-feature | develop-main | |
+| Related repositories のメンテナンス用 (python 3.9) | develop-main | support/v* | 現在時点(2026-3)の旧optinistはvesion 2系のため、`support/v2` とする |
 | | | | |
 
 ### その他
@@ -34,9 +34,9 @@
 
 | branch役割 | 現行branch名 | 更新後branch名 | 備考 |
 | - | - | - | - |
-| Araya主開発用branch | develop-subscription (v1.0時点) | develop-main (v1.1以降) | |
+| Araya主開発用branch | develop-subscription (v1.0時点) | develop-main (v1.1以降) | 2026-5 に develop-main へ切替済み（develop-subscription は利用終了） |
+| 旧バージョン（更新終了）のメンテナンス用 | develop-main | support/v* | 現在時点(2026-5)では `support/v0` を用意 |
 | | | | |
 
 - 検討事項
   - [ ] 当初は barebone-studio の v3系 が araya-optinist の v1 系に対応する形となる。 このバージョンの対応・管理方式を、別途ルールとして明記しておく必要がある
-
